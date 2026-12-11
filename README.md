@@ -1,186 +1,177 @@
-# 👋 Hi, I'm Navid Bakhtiary
+# Navid Bakhtiary
 
-Backend Developer with 13+ years of experience building database-driven applications, backend services, REST APIs, and production-oriented software systems.
+**Backend Engineer | PHP & Laravel | PostgreSQL | Python & AI Integration**
 
-My main stack is **Laravel**, **PHP**, **PostgreSQL**, **MySQL**, and **Python**. I also work with **FastAPI**, **React**, **TypeScript**, **Docker**, **Nginx**, and AI/ML integrations using tools such as **OpenAI**, **Groq**, and LLM-based workflows.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/navid-bakhtiary/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github)](https://github.com/navidbakhtiary)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:navidbakhtiary@gmail.com)
 
-I focus on building clean, maintainable, and practical backend systems that connect databases, APIs, automation, AI services, and real-world business or research workflows.
+📍 Germany
 
----
+## About Me
 
-## 💡 What I Do Best
+I am a software engineer with 13+ years of experience designing and building backend systems, APIs, and database-driven applications. My work spans business, healthcare, and scientific software, with a focus on turning complex requirements and data workflows into reliable, maintainable applications.
 
-- Design and build backend architectures with Laravel and PHP
-- Develop clean, secure, and maintainable REST APIs
-- Design relational databases with PostgreSQL, MySQL, and SQL
-- Build reusable Laravel packages and backend components
-- Integrate Python and FastAPI services into backend systems
-- Connect machine learning and LLM services with real applications
-- Improve code quality with testing, static analysis, documentation, and CI
-- Deploy and maintain applications using Docker, Nginx, Ubuntu Server, and GitHub Actions
+My strongest area is backend engineering: structuring application logic, designing REST APIs and relational data models, building reusable components, and integrating services across system boundaries. I also work with Python and AI technologies to connect data-processing workflows, machine-learning inference, and LLM capabilities with production applications.
 
----
+I approach engineering problems with an emphasis on clear design, data integrity, performance, testability, and long-term maintainability. I enjoy learning unfamiliar domains, solving complex technical problems, and collaborating with people to deliver useful software.
 
-## 🏆 Selected Achievements
+## Core Engineering Strengths
 
-- 13+ years of professional software development experience
-- Built backend systems for business, healthcare, scientific, and data-driven applications
-- Developed Laravel-based APIs, authentication flows, database schemas, and reusable backend modules
-- Integrated Python, FastAPI, machine learning models, and LLM-powered features into practical software systems
-- Created reusable Laravel package concepts for API responses, data import, and user lifecycle management
-- Taught Artificial Intelligence, Object-Oriented Programming, and Database Systems as a university lecturer
-- Worked across backend development, database design, API architecture, AI integration, and deployment workflows
+These are the engineering capabilities I bring to software projects, independent of any particular technology or employer.
 
----
+- **Backend system design:** Breaking down requirements into well-structured backend components, service layers, and application workflows.
+- **API engineering and integration:** Designing consistent REST APIs, authentication and authorization flows, and reliable communication between applications and external services.
+- **Relational data modelling:** Translating domain concepts into structured relational models, defining relationships and constraints, and improving data access and query performance.
+- **Software design and maintainability:** Applying object-oriented design, reusable components, appropriate design patterns, and clear separation of responsibilities.
+- **Software quality and testing:** Using test-driven development, automated tests, and systematic validation to improve reliability and reduce regressions.
+- **Data engineering:** Building workflows to ingest, validate, clean, transform, deduplicate, consolidate, and report on heterogeneous and large-scale datasets.
+- **AI and ML application integration:** Connecting machine-learning inference and LLM capabilities to backend applications, including retrieval-based workflows that ground responses in relevant data.
+- **Problem solving and technical communication:** Analysing complex problems, explaining technical concepts, documenting solutions, and sharing knowledge through collaboration and teaching.
 
-## 📦 Laravel Packages & Reusable Work
+## Current Technology Stack & Tools
 
-### Bersiv API Response
+This section lists technologies, frameworks, packages, platforms, and development tools I have worked with. It is separate from the engineering capabilities described above.
 
-A Laravel package for clean, consistent, and semantic JSON API responses.
+**Languages**  
+PHP · Python · SQL · TypeScript
 
-Key features:
+**Backend Frameworks & Platforms**  
+Laravel · FastAPI · REST APIs
 
-- Standardized success and error response structures
-- Semantic response methods for authentication, validation, data, process, AI, and external API workflows
-- Laravel resource support
-- Localization support
-- PHPUnit test coverage
-- GitHub Actions, Laravel Pint, and PHPStan support
+**Frontend**  
+React · TypeScript · HTML · CSS · Tailwind CSS
 
----
+**Databases & Data Processing**  
+PostgreSQL · MySQL · DuckDB · pandas · Parquet · GZIP
 
-## 🛠️ Core Tech Stack
+**AI, Machine Learning & LLM Tools**  
+OpenAI · Groq · OpenRouter · LangChain · FAISS · Hugging Face · Random Forest · LSTM · RAG workflows
 
-### Backend Engineering
+**Laravel Packages & Engineering Tools**  
+Composer · Laravel Sanctum · PHPUnit · Orchestra Testbench · PHPStan · Larastan · Laravel Pint · Git · GitHub Actions · Scribe
 
-![Laravel](https://img.shields.io/badge/Laravel-F72C1F?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP_8.3-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0A0A0A?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
+**Infrastructure & Deployment**  
+Docker · Nginx · Ubuntu Server
 
-### Databases
+**Development Environment & API Tools**  
+Visual Studio Code · code-server · Postman · Git · Windows ·  
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005e86?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge)
-![Database Design](https://img.shields.io/badge/Database_Design-1E293B?style=for-the-badge)
+**AI-Assisted Development**  
+ChatGPT · GitHub Copilot · Claude · Gemini
 
-### AI, ML & Data Integration
+## Public Repositories
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-1F6FEB?style=for-the-badge)
-![LLM Integration](https://img.shields.io/badge/LLM_Integration-6E44FF?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge)
-![Data Pipelines](https://img.shields.io/badge/Data_Pipelines-0F766E?style=for-the-badge)
+These public repositories show examples of my backend, package-development, Python utility, and application work.
 
-### Architecture, Quality & Testing
+| Repository | Description |
+|---|---|
+| [bersiv-api-response](https://github.com/navidbakhtiary/bersiv-api-response) | A Laravel package for consistent, semantic JSON API responses, with helpers for authentication, validation, data, process, AI, and external API scenarios. |
+| [PythonUtilities](https://github.com/navidbakhtiary/PythonUtilities) | A Python utility collection for data-frame operations, data cleaning, statistical comparisons, Excel manipulation, file handling, and geospatial processing. |
+| [BohemiaBlog](https://github.com/navidbakhtiary/BohemiaBlog) | A Laravel blogging API example featuring authentication with Sanctum, post and comment management, moderation, soft deletion, scheduled tasks, and TDD. |
+| [ToDoPackage](https://github.com/navidbakhtiary/ToDoPackage) | A reusable Laravel ToDo package for task and label management, status changes, email notifications, API authentication, and automated tests. |
+| [Padra-medical-prescription-mechanization-software](https://github.com/navidbakhtiary/Padra-medical-prescription-mechanization-software) | A healthcare prescription-management application developed with C#/.NET and SQL Server. |
 
-![OOP](https://img.shields.io/badge/OOP-2D3748?style=for-the-badge)
-![TDD](https://img.shields.io/badge/TDD-7C3AED?style=for-the-badge)
-![PHPUnit](https://img.shields.io/badge/PHPUnit-3C873A?style=for-the-badge)
-![PHPStan](https://img.shields.io/badge/PHPStan-4F46E5?style=for-the-badge)
-![Laravel Pint](https://img.shields.io/badge/Laravel_Pint-F72C1F?style=for-the-badge)
+### Private Repositories
 
-### DevOps & Tools
+I also maintain private repositories containing project-specific applications, packages, and development work. These repositories are not publicly accessible, but are available to colleagues and authorised collaborators.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+## Professional Experience
 
-### Frontend
+### Backend Engineer | AI Integration
+**Julius Kühn-Institut** · Full-time  
+Dec 2023 – Dec 2026 · Kleinmachnow, Germany · Hybrid
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+Developed backend services and data infrastructure for an AI-enabled Agroforestry Decision Support System (DSS), integrating scientific simulation data, environmental sensor measurements, life-cycle assessment (LCA) datasets, machine-learning models, and LLM-powered capabilities.
 
----
+- Designed and implemented backend APIs and data services for a scientific decision-support platform.
+- Designed and maintained a relational database with approximately 50 interconnected tables modelling agroforestry entities and scientific datasets.
+- Developed a reusable data-importer package and integrated heterogeneous datasets, including approximately 9 GB of simulation data (15 million records across 90 columns), 104,000 sensor records, geospatial datasets, and thousands of LCA records.
+- Implemented query-result caching to improve frequently used data retrieval operations.
+- Developed Python utilities and preprocessing workflows for data extraction, cleaning, deduplication, transformation, validation, consolidation, geospatial processing, statistical evaluation, and automated Excel reporting. Used DuckDB, Parquet, and GZIP for large-scale data processing and storage.
+- Integrated Random Forest and LSTM models for yield prediction and microclimate forecasting, exposing model inference through FastAPI services and REST APIs.
+- Integrated OpenAI and Groq LLM services and implemented a Retrieval-Augmented Generation (RAG) workflow for sensor datasets using LangChain and FAISS. Retrieved relevant sensor-data contexts were incorporated into prompts to support data-grounded AI-agent responses.
+- Contributed React and TypeScript components for data visualisation and scenario exploration.
+- Integrated supporting services, including R-based services for LCA workflows, into the platform infrastructure.
 
-## 🧰 Development Environment
+### Backend Developer
+**MAAFads** · Full-time  
+Mar 2023 – Sep 2023 · Sanandaj, Iran · Hybrid
 
-![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![code-server](https://img.shields.io/badge/code--server-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+Developed online services for an advertising platform managing campaigns, user accounts, and analytics data.
 
----
+- Developed backend functionality using Laravel and MySQL for campaign management, user accounts, and platform data.
+- Built and maintained REST APIs for internal tools and web applications supporting advertisement management and reporting.
+- Developed and customised WordPress websites for marketing and advertising content, including theme and plugin adjustments.
+- Designed database structures and maintained Linux-based hosting environments and Git workflows.
 
-## 🤖 AI Coding & Productivity Tools
+### Backend Developer (PHP / Laravel)
+**Padra Gostar-e Sanandaj** · Full-time  
+Apr 2020 – Mar 2023 · Sanandaj, Iran · Hybrid
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-202123?style=for-the-badge&logo=openai&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-1DB6E0?style=for-the-badge&logo=github&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-000000?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-202123?style=for-the-badge&logo=openai&logoColor=white)
+Developed backend architectures, relational databases, and API-driven applications for business platforms.
 
-I use AI tools for:
+- Designed backend architectures and relational database structures using PHP, Laravel, and MySQL.
+- Developed REST APIs, authentication systems, and backend services using Eloquent, migrations, middleware, and other Laravel components.
+- Worked on laboratory reservation, horticulture management, and taxi monitoring and fleet-management applications.
+- Improved database queries and backend performance for reporting, monitoring, and data retrieval workflows.
+- Developed reusable Laravel components, including a ToDo management package distributed through Composer, and implemented a blogging platform API.
+- Applied object-oriented design, design patterns, test-driven development, and PHPUnit to improve code quality and maintainability.
 
-- code review and refactoring
-- debugging support
-- architecture exploration
-- technical documentation
-- test generation
-- productivity improvement
+### WordPress Developer
+**Padra Gostar-e Sanandaj** · Part-time  
+Oct 2020 – Aug 2022 · Tehran Province, Iran
 
----
+Developed and maintained WordPress websites for businesses and online platforms.
 
-## 🚀 What I Build
+- Deployed and configured WordPress websites on Linux hosting environments using cPanel and MySQL.
+- Customised and extended WordPress themes and plugins using PHP, CSS, and JavaScript.
+- Developed and modified plugins to support website functionality and content management.
+- Worked on website performance optimisation, SEO configuration, and Google search visibility.
 
-### Backend Platforms & APIs
+### Laravel Developer
+**kubak** · Part-time  
+Jul 2020 – Sep 2020 · Sanandaj, Iran · On-site
 
-I design and implement:
+Contributed to backend improvements for a taxi monitoring and fleet-management platform.
 
-- Laravel backend architectures
-- REST APIs
-- authentication and authorization workflows
-- database schemas and migrations
-- API response structures
-- service layers and reusable components
-- backend systems for business, data, and operational workflows
+- Developed backend features using Laravel and PHP.
+- Contributed to database design and application logic using MySQL.
+- Supported REST APIs used for communication between application components.
+- Collaborated with the development team through Git-based workflows.
 
-### Data & AI-Integrated Systems
+### Lecturer
+**Technical and Vocational University** · Part-time  
+Sep 2017 – Sep 2020 · Sanandaj, Iran · On-site
 
-I build systems that connect backend applications with:
+Taught undergraduate computer engineering courses focused on software engineering and artificial intelligence.
 
-- Python services
-- FastAPI microservices
-- machine learning inference
-- LLM-powered assistants
-- data validation and transformation pipelines
-- reporting and analysis workflows
+- Delivered courses in Artificial Intelligence, Object-Oriented Programming, and Database Systems.
+- Taught algorithms, software design principles, and relational database concepts.
+- Guided students in applying programming and database concepts to practical software development tasks.
 
-### Reusable Packages & Developer Tools
+### C# Developer
+**Padra Gostar-e Sanandaj** · Part-time  
+Mar 2014 – Mar 2019 · Sanandaj, Iran · Hybrid
 
-I work on reusable backend tools that improve:
+Developed Windows-based software solutions and database systems for healthcare applications.
 
-- API consistency
-- development speed
-- authentication workflows
-- data import processes
-- code quality
-- documentation
-- testing and maintainability
+- Designed and implemented a prescription management system using C#, .NET, and SQL Server.
+- Built database structures and application logic for medical records and prescription data.
+- Developed reporting and data-processing features supporting healthcare workflows.
+- Contributed to a production system used in healthcare and insurance workflows; the system supported Padra's 2018 performance certificate from the Salamat Insurance Organization of Iran.
 
----
+### Artificial Intelligence Developer
+**Freelance**  
+Mar 2013 – Sep 2015 · Sanandaj, Iran
 
-## 📈 GitHub Stats
+Worked on academic and applied projects involving machine learning, data mining, and statistical analysis.
 
-<!-- Optional GitHub stats -->
-<!--
-![Navid's GitHub stats](https://github-readme-stats.vercel.app/api?username=navidbakhtiary&show_icons=true&theme=radical)
--->
+- Built analytical models using MATLAB and related machine-learning tools for research and experimentation.
 
-![Trophy](https://github-profile-trophy.vercel.app/?username=navidbakhtiary&theme=radical&no-frame=true&row=1&column=6)
+## Contact
 
----
-
-## 📫 Contact
-
-- LinkedIn: [linkedin.com/in/navid-bakhtiary](https://linkedin.com/in/navid-bakhtiary)
-- Location: Germany
+- **LinkedIn:** [linkedin.com/in/navid-bakhtiary](https://www.linkedin.com/in/navid-bakhtiary/)
+- **GitHub:** [github.com/navidbakhtiary](https://github.com/navidbakhtiary)
+- **Email:** [navidbakhtiary@gmail.com](mailto:navidbakhtiary@gmail.com)
+- **Location:** Germany

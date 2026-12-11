@@ -33,32 +33,79 @@ These are the engineering capabilities I bring to software projects, independent
 
 This section lists technologies, frameworks, packages, platforms, and development tools I have worked with. It is separate from the engineering capabilities described above.
 
-**Languages**  
-PHP · Python · SQL · TypeScript
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=databricks&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-**Backend Frameworks & Platforms**  
-Laravel · FastAPI · REST APIs
+### Backend Frameworks & Platforms
 
-**Frontend**  
-React · TypeScript · HTML · CSS · Tailwind CSS
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 
-**Databases & Data Processing**  
-PostgreSQL · MySQL · DuckDB · pandas · Parquet · GZIP
+### Frontend
 
-**AI, Machine Learning & LLM Tools**  
-OpenAI · Groq · OpenRouter · LangChain · FAISS · Hugging Face · Random Forest · LSTM · RAG workflows
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**Laravel Packages & Engineering Tools**  
-Composer · Laravel Sanctum · PHPUnit · Orchestra Testbench · PHPStan · Larastan · Laravel Pint · Git · GitHub Actions · Scribe
+### Databases & Data Processing
 
-**Infrastructure & Deployment**  
-Docker · Nginx · Ubuntu Server
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Parquet](https://img.shields.io/badge/Apache_Parquet-50ABF1?style=for-the-badge&logo=apache&logoColor=white)
+![GZIP](https://img.shields.io/badge/GZIP-4B5563?style=for-the-badge&logo=files&logoColor=white)
 
-**Development Environment & API Tools**  
-Visual Studio Code · code-server · Postman · Git · Windows ·  
+### AI, Machine Learning & LLM Tools
 
-**AI-Assisted Development**  
-ChatGPT · GitHub Copilot · Claude · Gemini
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logo=openrouter&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-00599C?style=for-the-badge&logo=meta&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Random Forest](https://img.shields.io/badge/Random_Forest-26734D?style=for-the-badge)
+![LSTM](https://img.shields.io/badge/LSTM-6A5ACD?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
+
+### Laravel Packages & Engineering Tools
+
+![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
+![Laravel Sanctum](https://img.shields.io/badge/Laravel_Sanctum-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHPUnit](https://img.shields.io/badge/PHPUnit-3C873A?style=for-the-badge&logo=php&logoColor=white)
+![Orchestra Testbench](https://img.shields.io/badge/Orchestra_Testbench-6B7280?style=for-the-badge)
+![PHPStan](https://img.shields.io/badge/PHPStan-4F46E5?style=for-the-badge)
+![Larastan](https://img.shields.io/badge/Larastan-7C3AED?style=for-the-badge)
+![Laravel Pint](https://img.shields.io/badge/Laravel_Pint-F72C1F?style=for-the-badge&logo=laravel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Scribe](https://img.shields.io/badge/Scribe-64748B?style=for-the-badge&logo=readthedocs&logoColor=white)
+
+### Infrastructure & Deployment
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+
+### Development Environment & API Tools
+
+![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![code-server](https://img.shields.io/badge/code--server-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+### AI-Assisted Development
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ## Public Repositories
 
